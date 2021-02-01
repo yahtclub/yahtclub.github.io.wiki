@@ -1,6 +1,6 @@
 # Overview 
 
-**What we'll do together**
+**What you'll do**
 
 1. Create a GitHub profile
 2. Launch a GitHub User Page
