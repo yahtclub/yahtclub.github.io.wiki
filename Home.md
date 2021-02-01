@@ -1,1 +1,1 @@
-Welcome to the yahtclub.github.io wiki!
+**YAHT CLUB** is the student innovation wing of You Are Here Inc. In this wiki you'll find notes and exercises.
