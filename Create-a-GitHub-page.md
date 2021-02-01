@@ -1,4 +1,4 @@
-### What we'll do
+### What we'll do together
 
 1. Create a GitHub profile
 2. Use a template to generate a GitHub page
