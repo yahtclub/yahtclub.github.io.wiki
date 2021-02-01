@@ -1,0 +1,1 @@
+Exercises we'll do over the course of the internship
