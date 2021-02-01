@@ -3,8 +3,8 @@
 **What we'll do together**
 
 1. Create a GitHub profile
-2. Use a template to generate a GitHub page
-3. Edit HTML to customize your GitHub page
+2. Use a template to generate a GitHub page ([guide](https://github.com/yahtclub/yahtclub.github.io/issues/1))
+3. Edit HTML to customize your GitHub page 
 
 **Learning objectives**
 
@@ -12,11 +12,6 @@
 2. Know why engineers use GitHub
 3. Know what a repository is
 4. Know how to read and edit HTML markup
-
-# How Tos
-
-**How to use a template to generate a GitHub page**
-
 
 
 
