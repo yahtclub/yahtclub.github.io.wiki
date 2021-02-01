@@ -1,12 +1,12 @@
+### What we'll do
+
+1. Create a GitHub profile
+2. Use a template to generate a GitHub page
+3. Edit HTML to customize your GitHub page
+
 ### Learning objectives
 
-The goal of this exercise is to teach you how to:
-
-1. Create a GitHub repository
-2. Edit existing HTML
-
-### Tasks
-
-1. You will create a GitHub profile
-2. You will launch your own GitHub page from a template
-3. You will edit HTML files to customize your GitHub page
+1. Know what GitHub is
+2. Know why engineers use GitHub
+3. Know what a repository is
+4. Know how to read and edit HTML markup
