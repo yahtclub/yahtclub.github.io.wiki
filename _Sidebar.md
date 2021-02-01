@@ -1,4 +1,4 @@
-**YAHT CLUB** is the student innovation wing of You Are Here Inc.
+Welcome to **YAHT CLUB**.
 
 
 ## Exercises
