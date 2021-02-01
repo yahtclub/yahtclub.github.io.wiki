@@ -1,7 +1,9 @@
 ### Learning objectives
 
-1. You know how to create a GitHub repository
-2. You know how to edit existing HTML
+The goal of this exercise is to teach you how to:
+
+1. Create a GitHub repository
+2. Edit existing HTML
 
 ### Tasks
 
