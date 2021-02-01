@@ -4,7 +4,7 @@
 
 1. Create a GitHub profile
 2. Use a template to generate a GitHub page ([guide](https://github.com/yahtclub/yahtclub.github.io/issues/1))
-3. Edit HTML to customize your GitHub page 
+3. Edit HTML to customize your GitHub page ([guide](https://github.com/yahtclub/yahtclub.github.io/issues/2))
 
 **Learning objectives**
 
