@@ -3,7 +3,7 @@
 **What you'll do**
 
 1. Create a GitHub profile
-2. Launch a GitHub User Page
+2. Launch a GitHub User Page ([instructions](https://guides.github.com/features/pages/))
 3. Use a template to generate a GitHub Project Page ([guide](https://github.com/yahtclub/yahtclub.github.io/issues/1))
 4. Edit HTML to customize your GitHub page ([guide](https://github.com/yahtclub/yahtclub.github.io/issues/2))
 
